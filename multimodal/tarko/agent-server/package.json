@@ -37,11 +37,11 @@
     "@types/supertest": "^6.0.2",
     "cors": "^2.8.5",
     "express": "4.21.2",
-    "http-proxy-middleware": "^2.0.6",
+    "http-proxy-middleware": "^3.0.7",
     "lowdb": "^6.0.1",
     "nanoid": "^5.0.8",
     "supertest": "^7.0.0",
     "typescript": "^5.5.3",
-    "vitest": "3.2.4"
+    "vitest": "3.2.6"
   }
 }
